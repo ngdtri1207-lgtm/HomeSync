@@ -1,0 +1,11 @@
+﻿# Python @ venv
+.venv/
+__pycache__/
+*.pyc
+.env
+# Firmware & PlatformIO
+.pio/
+.vscode/
+# OS
+.DS_Store 
+Thumbs.db
