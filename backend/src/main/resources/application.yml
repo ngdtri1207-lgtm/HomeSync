@@ -1,0 +1,22 @@
+spring.application.name=backend
+server:
+  port: 8080
+
+spring:
+  application:
+    name: homesync-backend
+  datasource:
+    url: jdbc:postgresql://localhost:5432/${POSTGRES_DB:homesync_db}
+    username: ${POSTGRES_USER:postgres_admin}
+    password: ${POSTGRES_PASSWORD:postgres_secret_pass}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+mqtt:
+  broker-url: tcp://localhost:1883
+  client-id: homesync-backend-server
